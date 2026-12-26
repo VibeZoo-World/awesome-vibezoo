@@ -1,0 +1,3320 @@
+{
+  "as_of": "2026-12-26",
+  "source": "https://vibezoo.world/api/gallery?scope=scenes",
+  "scenes": [
+    {
+      "id": "a-aafc-lysimeter-greenhouse",
+      "title": "AAFC · Lysimeter Greenhouse",
+      "collection": "real",
+      "format": "sog",
+      "gallery": "https://vibezoo.world/gallery#a-aafc-lysimeter-greenhouse",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-abandoned-pool",
+      "title": "Abandoned municipal pool",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-abandoned-pool",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-africa-university-i5-hub",
+      "title": "Africa University · i5 Hub",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-africa-university-i5-hub",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-agentic-azure-bay-adventure-park-model",
+      "title": "Azure Bay · Seaside amusement park",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-agentic-azure-bay-adventure-park-model",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-agentic-french-fountain-garden-model",
+      "title": "French garden · Fountains and promenades",
+      "collection": "realistic",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-agentic-french-fountain-garden-model",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-agentic-high-poly-oak-kitchen-model",
+      "title": "Modern Oak Kitchen",
+      "collection": "realistic",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-agentic-high-poly-oak-kitchen-model",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-agentic-jade-court-chinese-restaurant-model",
+      "title": "Jade Court Restaurant",
+      "collection": "realistic",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-agentic-jade-court-chinese-restaurant-model",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-ani-ruins-3dgs-scene",
+      "title": "Kars · Ruins of Ani",
+      "collection": "real",
+      "format": "sog",
+      "gallery": "https://vibezoo.world/gallery#a-ani-ruins-3dgs-scene",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-ash-in-shibuya",
+      "title": "Tokyo · Shibuya Neon",
+      "collection": "stylized",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-ash-in-shibuya",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-astra-apartment-tour",
+      "title": "Sunlit apartment · Four bedrooms",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-astra-apartment-tour",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-astra-catskills-cabin",
+      "title": "Catskills · Woodland cabin",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-astra-catskills-cabin",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-astra-clough-commons",
+      "title": "Clough Commons · Campus building",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-astra-clough-commons",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-astra-feline-room-static",
+      "title": "Feline Navidad · Christmas Room",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-astra-feline-room-static",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-astra-forbidden-city-night",
+      "title": "Forbidden City · Moonlit tour",
+      "collection": "stylized",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-astra-forbidden-city-night",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-astra-grand-teton",
+      "title": "Grand Teton · Mountain hike",
+      "collection": "stylized",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-astra-grand-teton",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-astra-jetis-digital-twin",
+      "title": "Jetis · Seafood processing facility",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-astra-jetis-digital-twin",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-astra-kamakura-coast",
+      "title": "Kamakura · Shichirigahama Beach",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-astra-kamakura-coast",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-astra-kowloon-1989",
+      "title": "Hong Kong · Kowloon Walled City",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-astra-kowloon-1989",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-astra-la-ballena-alegre",
+      "title": "Spain · Ballena coastal campground",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-astra-la-ballena-alegre",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-astra-living-room-high",
+      "title": "Astra · Living Room",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-astra-living-room-high",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-astra-london-on-foot",
+      "title": "London · City walk",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-astra-london-on-foot",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-astra-machu-picchu",
+      "title": "Machu Picchu · Mountain Ruins",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-astra-machu-picchu",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-astra-midosuji-osaka",
+      "title": "Osaka · Midosuji",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-astra-midosuji-osaka",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-astra-nyc-traffic",
+      "title": "New York · Sixth Avenue",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-astra-nyc-traffic",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-astra-route-to-grasse",
+      "title": "Provence · Road through rose fields",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-astra-route-to-grasse",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-astra-saint-peters-raytraced",
+      "title": "Vatican City · St Peter’s Basilica",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-astra-saint-peters-raytraced",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-astra-seu-plane-trees",
+      "title": "Southeast University · Plane Tree Avenue",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-astra-seu-plane-trees",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-astra-shanghai-high-school",
+      "title": "Shanghai High School · Xuhui campus",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-astra-shanghai-high-school",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-astra-studio-brass-gallery",
+      "title": "Brass Gallery",
+      "collection": "realistic",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-astra-studio-brass-gallery",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-astra-suzhou-museum",
+      "title": "Suzhou Museum · Architecture tour",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-astra-suzhou-museum",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-astra-tenochtitlan-eagle",
+      "title": "Tenochtitlan · 1519",
+      "collection": "realistic",
+      "format": "procedural_scene",
+      "gallery": "https://vibezoo.world/gallery#a-astra-tenochtitlan-eagle",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-astra3d-pilot-q0001-glb",
+      "title": "Traditional House Exhibition",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-astra3d-pilot-q0001-glb",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-astra3d-pilot-q0002-glb",
+      "title": "Commercial Atrium",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-astra3d-pilot-q0002-glb",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-athenaion",
+      "title": "Ancient Greece · Temple valley",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-athenaion",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-aurelia-isle-of-light",
+      "title": "Aurelia · Isle of Light",
+      "collection": "stylized",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-aurelia-isle-of-light",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-bakeoff-astra-room",
+      "title": "Astra · Room Benchmark",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-bakeoff-astra-room",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-baoding-1894",
+      "title": "Baoding · Old Town walk",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-baoding-1894",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-basel-university-cloister",
+      "title": "University of Basel · Courtyard and Cloister",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-basel-university-cloister",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-beihang-shahe-wind-letters",
+      "title": "Beihang University · Shahe Campus",
+      "collection": "real",
+      "format": "godot",
+      "gallery": "https://vibezoo.world/gallery#a-beihang-shahe-wind-letters",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-beijing-ring13-night",
+      "title": "Beijing · Second Ring Road at Night",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-beijing-ring13-night",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-belgium-campus-open-day-ue5",
+      "title": "Belgium Campus · Stellenbosch Open Day",
+      "collection": "real",
+      "format": "exe",
+      "gallery": "https://vibezoo.world/gallery#a-belgium-campus-open-day-ue5",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-berkeley-simulator",
+      "title": "UC Berkeley · Campus Landmarks",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-berkeley-simulator",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-biblioteca-vasconcelos",
+      "title": "Mexico City · Biblioteca Vasconcelos",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-biblioteca-vasconcelos",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-bikini-bottom",
+      "title": "Bikini Bottom · Neighbourhood",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-bikini-bottom",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-blackpool-after-dark",
+      "title": "Blackpool After Dark",
+      "collection": "stylized",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-blackpool-after-dark",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-bratislava-castle-old-town",
+      "title": "Bratislava · Castle and Old Town",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-bratislava-castle-old-town",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-broken-sky",
+      "title": "Shattered Horizon · Fantasy continent",
+      "collection": "stylized",
+      "format": "uproject",
+      "gallery": "https://vibezoo.world/gallery#a-broken-sky",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-caltech-explorer",
+      "title": "Caltech · Campus tour",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-caltech-explorer",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-campus3d-ai",
+      "title": "Penn State · University Park",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-campus3d-ai",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-canopy-passage",
+      "title": "Canopy Passage · Rainforest trail",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-canopy-passage",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-canterbury-university-cherry-walk",
+      "title": "University of Canterbury · Cherry blossom walk",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-canterbury-university-cherry-walk",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-carnegie-mellon-simulator",
+      "title": "Carnegie Mellon · Campus Walk",
+      "collection": "stylized",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-carnegie-mellon-simulator",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-casa-ocaso",
+      "title": "Casa Ocaso · Cliffside Lounge",
+      "collection": "realistic",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-casa-ocaso",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-chicago-cityscape",
+      "title": "Chicago · River skyline",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-chicago-cityscape",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-chongqing-city-lab",
+      "title": "Chongqing · Two Rivers Interchange",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-chongqing-city-lab",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-chymes-gurney-3d-tour",
+      "title": "Chymes Gurney apartment",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-chymes-gurney-3d-tour",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-claude-angkor-wat",
+      "title": "Angkor Wat — Sunrise over the Temple Mountain",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-angkor-wat",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-bete-giyorgis",
+      "title": "Bete Giyorgis — Church of Saint George, Lalibela",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-bete-giyorgis",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-borobudur",
+      "title": "Borobudur — Sunrise over the Kedu Plain",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-borobudur",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-chernobyl-house",
+      "title": "Chernobyl House",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-claude-chernobyl-house",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-claude-chichen-itza",
+      "title": "Chichén Itzá — The Serpent Descends",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-chichen-itza",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-christ-redeemer",
+      "title": "Christ the Redeemer — Corcovado, Rio de Janeiro",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-christ-redeemer",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-colosseum",
+      "title": "Colosseum — Last Light on Travertine",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-colosseum",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-djenne-mosque",
+      "title": "Great Mosque of Djenné",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-djenne-mosque",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-eiffel-tower",
+      "title": "Eiffel Tower — First Light on Iron",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-eiffel-tower",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-giza-pyramids",
+      "title": "Pyramids of Giza",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-giza-pyramids",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-golden-gate",
+      "title": "Golden Gate Bridge",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-golden-gate",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-golden-temple",
+      "title": "Harmandir Sahib — The Golden Temple at Dawn",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-golden-temple",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-grand-canyon",
+      "title": "Grand Canyon — Sunset from Mather Point",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-grand-canyon",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-great-wall",
+      "title": "Great Wall at Mutianyu",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-great-wall",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-hagia-sophia",
+      "title": "Hagia Sophia — Golden Hour over the Bosphorus",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-hagia-sophia",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-himeji-castle",
+      "title": "Himeji Castle — White Heron in Spring",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-himeji-castle",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-iguazu-falls",
+      "title": "Iguazu Falls — Garganta del Diablo at Dawn",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-iguazu-falls",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-kilimanjaro",
+      "title": "Kilimanjaro — Dawn over the Roof of Africa",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-kilimanjaro",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-marina-bay",
+      "title": "Marina Bay Sands — Ship Above the Bay",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-marina-bay",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-mont-saint-michel",
+      "title": "Mont-Saint-Michel — the archangel's rock at low tide",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-mont-saint-michel",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-neuschwanstein",
+      "title": "Neuschwanstein Castle — Autumn Morning above the Pöllat Gorge",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-neuschwanstein",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-niagara-falls",
+      "title": "Niagara Falls — Thunder in Autumn Light",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-niagara-falls",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-parthenon",
+      "title": "Parthenon — Golden Hour on the Sacred Rock",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-parthenon",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-perito-moreno",
+      "title": "Perito Moreno Glacier — the blue wall of Lago Argentino",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-perito-moreno",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-petra",
+      "title": "Petra — Al-Khazneh · The Rose-Red Treasury",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-petra",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-petronas",
+      "title": "Petronas Twin Towers — Kuala Lumpur at blue hour",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-petronas",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-pisa",
+      "title": "Leaning Tower of Pisa — Afternoon on the Field of Miracles",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-pisa",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-potala-palace",
+      "title": "Potala Palace — Lhasa",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-potala-palace",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-sagrada-familia",
+      "title": "Sagrada Família",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-sagrada-familia",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-saint-basil",
+      "title": "Saint Basil's Cathedral — Blue Hour on Red Square",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-saint-basil",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-space-needle",
+      "title": "Space Needle — Gold Over Elliott Bay",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-space-needle",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-table-mountain",
+      "title": "Table Mountain — the cloth is laid",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-table-mountain",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-taj-mahal",
+      "title": "Taj Mahal — First Light on Marble",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-taj-mahal",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-tongariki-moai",
+      "title": "Moai of Ahu Tongariki",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-tongariki-moai",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-torres-del-paine",
+      "title": "Torres del Paine — first light on granite",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-torres-del-paine",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-tower-bridge",
+      "title": "Tower Bridge at blue hour",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-tower-bridge",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-twelve-apostles",
+      "title": "The Twelve Apostles — Port Campbell, Victoria",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-twelve-apostles",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-uluru",
+      "title": "Uluru",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-uluru",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-claude-victoria-falls",
+      "title": "Victoria Falls — Mosi-oa-Tunya",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-claude-victoria-falls",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-clemson-university-area10-3dtiles",
+      "title": "Clemson University · Area 10",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-clemson-university-area10-3dtiles",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-cold-relay-ue-project",
+      "title": "Industrial yard after rain",
+      "collection": "realistic",
+      "format": "uproject",
+      "gallery": "https://vibezoo.world/gallery#a-cold-relay-ue-project",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-columbia-find-the-owl",
+      "title": "Columbia University · Morningside Campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-columbia-find-the-owl",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-concordia-virtual-tour",
+      "title": "Concordia University · Virtual Tour++",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-concordia-virtual-tour",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-conway-hall-3d",
+      "title": "London · Conway Hall",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-conway-hall-3d",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-cqu-huxi-campus",
+      "title": "Chongqing University · Huxi campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-cqu-huxi-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-craig-clermont-cezaux-campus-2021",
+      "title": "Clermont-Ferrand · Cézeaux Campus and Surroundings",
+      "collection": "real",
+      "format": "gml",
+      "gallery": "https://vibezoo.world/gallery#a-craig-clermont-cezaux-campus-2021",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-craig-clermont-ferrand-urban-3dbuildings-2024",
+      "title": "Clermont-Ferrand · Urban Building Survey",
+      "collection": "real",
+      "format": "model",
+      "gallery": "https://vibezoo.world/gallery#a-craig-clermont-ferrand-urban-3dbuildings-2024",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-crystal-palace",
+      "title": "London · Crystal Palace",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-crystal-palace",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-cuhk-campus-3d",
+      "title": "Chinese University of Hong Kong · Sha Tin Campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-cuhk-campus-3d",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-cyberpunk-alleyway-market",
+      "title": "Cyberpunk night market",
+      "collection": "stylized",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-cyberpunk-alleyway-market",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-cyberpunk-apartments",
+      "title": "Koi House · Café in the rain",
+      "collection": "stylized",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-cyberpunk-apartments",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-delaware-memorial-hall",
+      "title": "University of Delaware · Memorial Hall",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-delaware-memorial-hall",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-delft-trompetstraat",
+      "title": "Delft · Trompetstraat",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-delft-trompetstraat",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-dubai-green-campus",
+      "title": "Dubai Municipality · Garden Court concept",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-dubai-green-campus",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-duke-kunshan-waterwalk",
+      "title": "Duke Kunshan University · Lakeside walk",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-duke-kunshan-waterwalk",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-dut-modeling",
+      "title": "Dalian University of Technology · Lingshui",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-dut-modeling",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-ecnu-minhang-blender",
+      "title": "East China Normal University · Minhang",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-ecnu-minhang-blender",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-edinburgh-through-the-lens",
+      "title": "Edinburgh · Old Town",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-edinburgh-through-the-lens",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-ellora-kailasa",
+      "title": "Ellora · Kailasa Temple",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-ellora-kailasa",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-explorable-bunker",
+      "title": "B-03 Bunker",
+      "collection": "realistic",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-explorable-bunker",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-fable-beach-house",
+      "title": "Fable 5.2 · Beach House",
+      "collection": "realistic",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-fable-beach-house",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-fable-emberfall-room-static",
+      "title": "Emberfall Forge",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-fable-emberfall-room-static",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-fable-kyoto-higashiyama",
+      "title": "Kyoto · Illustrated Higashiyama",
+      "collection": "stylized",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-fable-kyoto-higashiyama",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-fable-osaka-city",
+      "title": "Osaka · Shinsekai and Tennoji",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-fable-osaka-city",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-fayfa-mountain-rush",
+      "title": "Fayfa · Mountain Race Course",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-fayfa-mountain-rush",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-federal-university-otuoke-west",
+      "title": "Federal University Otuoke · West Campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-federal-university-otuoke-west",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-fhnw-area-5-1",
+      "title": "FHNW · Area 5.1",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-fhnw-area-5-1",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-fhnw-reception",
+      "title": "FHNW · Reception",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-fhnw-reception",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-flowith-hamnoy-winter",
+      "title": "Norway · Winter fishing village",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-flowith-hamnoy-winter",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-flowith-sakura-realm",
+      "title": "Sakura Realm · Windblown meadow",
+      "collection": "stylized",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-flowith-sakura-realm",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-flowith-shenzhen-2046",
+      "title": "Shenzhen Bay · 2046",
+      "collection": "stylized",
+      "format": "procedural_scene",
+      "gallery": "https://vibezoo.world/gallery#a-flowith-shenzhen-2046",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-flowith-storybook-street",
+      "title": "Storybook Street · Village walk",
+      "collection": "stylized",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-flowith-storybook-street",
+      "build_request": true,
+      "tested": {
+        "platform": "windows",
+        "task": "Tracking",
+        "version": "https://vibezoo.world/gallery#a-flowith-storybook-street/f3cdb0e7b6caae9ed299719cf0513309fb8a10b3e4caab77"
+      },
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-fudan-handan-campus",
+      "title": "Fudan University · Handan campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-fudan-handan-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-fzu-qishan-campus",
+      "title": "Fuzhou University · Qishan campus",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-fzu-qishan-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-gdut-university-town-campus",
+      "title": "Guangdong University of Technology · University Town Campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-gdut-university-town-campus",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-gensokyo-01",
+      "title": "Gensokyo · Hakurei Shrine and eastern mountains",
+      "collection": "stylized",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-gensokyo-01",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-georgia-tech-simulator",
+      "title": "Georgia Tech · Campus and Tech Square",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-georgia-tech-simulator",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-glasgow-city-lod2-photorealistic",
+      "title": "Glasgow · City Districts",
+      "collection": "real",
+      "format": "model",
+      "gallery": "https://vibezoo.world/gallery#a-glasgow-city-lod2-photorealistic",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-golden-temple",
+      "title": "Japanese temple · Golden courtyard",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-golden-temple",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-gotanda-station-hololab",
+      "title": "Tokyo · Gotanda Station Walk",
+      "collection": "real",
+      "format": "sog",
+      "gallery": "https://vibezoo.world/gallery#a-gotanda-station-hololab",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-gpt6-waterworks",
+      "title": "Waterworks · Pump house",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-gpt6-waterworks",
+      "build_request": true,
+      "tested": {
+        "platform": "windows",
+        "task": "Tracking",
+        "version": "https://vibezoo.world/gallery#a-gpt6-waterworks/74d83607bfea1963cf29cbef43668f9b93fdc8bb4bfa1e04"
+      },
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-grand-hotel-taipei",
+      "title": "Taipei · The Grand Hotel",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-grand-hotel-taipei",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-guangxi-university-campus-3d",
+      "title": "Guangxi University · Main campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-guangxi-university-campus-3d",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-gulmarg-kashmir",
+      "title": "Gulmarg · Mountain Town",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-gulmarg-kashmir",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-gulou",
+      "title": "Nanjing University · Gulou campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-gulou",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-hainan-middle-school-haiz",
+      "title": "Hainan Middle School · Fucheng Campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-hainan-middle-school-haiz",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-hannover-appelstrasse-3dgs",
+      "title": "Leibniz University Hannover · Appelstraße campus",
+      "collection": "real",
+      "format": "ply",
+      "gallery": "https://vibezoo.world/gallery#a-hannover-appelstrasse-3dgs",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-harrisburg-university-326-lobby",
+      "title": "Harrisburg University · 326 Lobby",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-harrisburg-university-326-lobby",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-harrisburg-university-library",
+      "title": "Harrisburg University Library",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-harrisburg-university-library",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-hemu-jikepulin-ski",
+      "title": "Hemu · Jikepulin Ski Resort",
+      "collection": "realistic",
+      "format": "procedural_scene",
+      "gallery": "https://vibezoo.world/gallery#a-hemu-jikepulin-ski",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-hku-main-campus",
+      "title": "University of Hong Kong · Main campus",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-hku-main-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-hku-shanghai-barrier-2030",
+      "title": "HKU Zhangjiang · Barrier 2030",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-hku-shanghai-barrier-2030",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-hku-zhangjiang-campus",
+      "title": "University of Hong Kong · Zhangjiang Campus in Shanghai",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-hku-zhangjiang-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-hkust-clear-water-bay-3dgs",
+      "title": "HKUST · Clear Water Bay from Above",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-hkust-clear-water-bay-3dgs",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-hkust-guangzhou-aerial-3dgs",
+      "title": "HKUST Guangzhou · Campus from Above",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-hkust-guangzhou-aerial-3dgs",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-hkust-guangzhou-digital-twin",
+      "title": "HKUST (Guangzhou) · Red Bird Square",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-hkust-guangzhou-digital-twin",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-hong-kong-island-westbound",
+      "title": "Hong Kong · Island tram route",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-hong-kong-island-westbound",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-horsetail-firefall",
+      "title": "Yosemite · Horsetail Fall",
+      "collection": "realistic",
+      "format": "procedural_scene",
+      "gallery": "https://vibezoo.world/gallery#a-horsetail-firefall",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-hust-east-campus",
+      "title": "HUST · Qiushui Walkway",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-hust-east-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-iiit-kottayam-campus",
+      "title": "IIIT Kottayam · Hillside Campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-iiit-kottayam-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-iit-delhi-campus-game",
+      "title": "IIT Delhi · Campus Walk",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-iit-delhi-campus-game",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-iit-gandhinagar-campus-photogrammetry",
+      "title": "IIT Gandhinagar · Campus Survey",
+      "collection": "real",
+      "format": "bin",
+      "gallery": "https://vibezoo.world/gallery#a-iit-gandhinagar-campus-photogrammetry",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-iit-guwahati-3d",
+      "title": "IIT Guwahati · Lakes and campus roads",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-iit-guwahati-3d",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-indiana-grunwald-bfa-2026",
+      "title": "Indiana University · Grunwald Gallery",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-indiana-grunwald-bfa-2026",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-indiana-maxwell-design-2026",
+      "title": "Indiana University · Maxwell Hall",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-indiana-maxwell-design-2026",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-indiana-memorial-union-alumni-hall",
+      "title": "Indiana University · Alumni Hall",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-indiana-memorial-union-alumni-hall",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-indiana-wells-creator-commons",
+      "title": "Indiana University · Wells Library Creator Commons",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-indiana-wells-creator-commons",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-is-zuddas-cave-sardinia-3dgs",
+      "title": "Sardinia · Is Zuddas Cave",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-is-zuddas-cave-sardinia-3dgs",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-its-informatics-3dgs",
+      "title": "ITS Surabaya · Informatics Building",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-its-informatics-3dgs",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-jasons-house",
+      "title": "Jason’s Seaside House",
+      "collection": "realistic",
+      "format": "ucas",
+      "gallery": "https://vibezoo.world/gallery#a-jasons-house",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-jei_3d-hub-manchester-institute",
+      "title": "Hubei University · Manchester Institute",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-jei_3d-hub-manchester-institute",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-jhu-homewood-campus-3dgs",
+      "title": "Johns Hopkins University · Homewood Campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-jhu-homewood-campus-3dgs",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-jhu-lost-on-campus",
+      "title": "Johns Hopkins University · Campus intersections",
+      "collection": "real",
+      "format": "py",
+      "gallery": "https://vibezoo.world/gallery#a-jhu-lost-on-campus",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-jiayuan-tour",
+      "title": "Tongji University · Jiading campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-jiayuan-tour",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-kaihin-makuhari-station",
+      "title": "Chiba · Kaihin-Makuhari Station",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-kaihin-makuhari-station",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-kalasatama-helsinki-photorealistic-mesh",
+      "title": "Helsinki · Kalasatama District",
+      "collection": "real",
+      "format": "obj",
+      "gallery": "https://vibezoo.world/gallery#a-kalasatama-helsinki-photorealistic-mesh",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-kentucky-state-campus-3d",
+      "title": "Kentucky State University · Frankfort campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-kentucky-state-campus-3d",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-khumbu-traverse",
+      "title": "Khumbu Traverse",
+      "collection": "realistic",
+      "format": "procedural_scene",
+      "gallery": "https://vibezoo.world/gallery#a-khumbu-traverse",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-kiel-university-botanical-greenhouses",
+      "title": "Kiel University · Botanical Garden",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-kiel-university-botanical-greenhouses",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-kimi-microduck-a-chocolate-factory-with-molten-chocolat",
+      "title": "MicroDuck · Chocolate Factory",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-kimi-microduck-a-chocolate-factory-with-molten-chocolat",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-kimi-microduck-a-circus-ring-with-a-sawdust-floor-a-tig",
+      "title": "MicroDuck · Circus Ring",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-kimi-microduck-a-circus-ring-with-a-sawdust-floor-a-tig",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-kimi-microduck-a-hospital-corridor-with-wet-floor-zones",
+      "title": "MicroDuck · Hospital Corridor",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-kimi-microduck-a-hospital-corridor-with-wet-floor-zones",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-kimi-microduck-a-low-gravity-orbital-hab-module-with-ma",
+      "title": "MicroDuck · Orbital Habitat",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-kimi-microduck-a-low-gravity-orbital-hab-module-with-ma",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-kimi-microduck-an-abandoned-mine-with-rubble-rail-track",
+      "title": "MicroDuck · Abandoned Mine",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-kimi-microduck-an-abandoned-mine-with-rubble-rail-track",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-kl-railcraft",
+      "title": "Kuala Lumpur · Railcraft",
+      "collection": "stylized",
+      "format": "procedural_scene",
+      "gallery": "https://vibezoo.world/gallery#a-kl-railcraft",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-koenji-station",
+      "title": "Tokyo · Kōenji Station",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-koenji-station",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-konark-sun-temple",
+      "title": "Konark · Sun Temple",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-konark-sun-temple",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-kong-lor",
+      "title": "Kong Lor Cave · River Journey",
+      "collection": "realistic",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-kong-lor",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-kowloon-1989",
+      "title": "Kowloon 1989 · Don’t Open the Door",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-kowloon-1989",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-kowloon-yc",
+      "title": "Kowloon Walled City · Alley Maze",
+      "collection": "realistic",
+      "format": "procedural_scene",
+      "gallery": "https://vibezoo.world/gallery#a-kowloon-yc",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-kunsan-university-campus-3dgs",
+      "title": "Kunsan National University · Digital Information Building",
+      "collection": "real",
+      "format": "ply",
+      "gallery": "https://vibezoo.world/gallery#a-kunsan-university-campus-3dgs",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-last-light-ue-project",
+      "title": "Coastal lighthouse · Dusk trail",
+      "collection": "realistic",
+      "format": "uproject",
+      "gallery": "https://vibezoo.world/gallery#a-last-light-ue-project",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-launceston-city-lidar-photogrammetric-mesh",
+      "title": "Launceston · City Survey",
+      "collection": "real",
+      "format": "model",
+      "gallery": "https://vibezoo.world/gallery#a-launceston-city-lidar-photogrammetric-mesh",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-le-pli",
+      "title": "Parisian café district",
+      "collection": "realistic",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-le-pli",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-leigh-high-school-simulator",
+      "title": "Leigh High School · Campus Simulator",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-leigh-high-school-simulator",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-leimen-industrial-facility",
+      "title": "Leimen · Industrial Hall",
+      "collection": "real",
+      "format": "sog",
+      "gallery": "https://vibezoo.world/gallery#a-leimen-industrial-facility",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-leoben-university-robotics-lab",
+      "title": "University of Leoben · Robotics Lab",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-leoben-university-robotics-lab",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-linkoping-university-lecture-hall",
+      "title": "Linköping University · Lecture Hall",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-linkoping-university-lecture-hall",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-longshan-temple-time",
+      "title": "Taipei · Longshan Temple",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-longshan-temple-time",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-los-angeles-in-code",
+      "title": "Los Angeles in Code",
+      "collection": "stylized",
+      "format": "procedural_scene",
+      "gallery": "https://vibezoo.world/gallery#a-los-angeles-in-code",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-manhattan-city-in-motion",
+      "title": "New York · Manhattan streets",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-manhattan-city-in-motion",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-market-street-san-francisco-1906",
+      "title": "San Francisco · Market Street in 1906",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-market-street-san-francisco-1906",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-maroochydore-splataverse-blocks",
+      "title": "Maroochydore · Coastal Homes",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-maroochydore-splataverse-blocks",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-mcgill-campus-simulator",
+      "title": "McGill University · Downtown campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-mcgill-campus-simulator",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-mcity-digital-twin",
+      "title": "University of Michigan · Mcity Test Facility",
+      "collection": "real",
+      "format": "usdc",
+      "gallery": "https://vibezoo.world/gallery#a-mcity-digital-twin",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-memorial-university-st-johns",
+      "title": "Memorial University · St. John’s campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-memorial-university-st-johns",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-mit-simulator",
+      "title": "MIT · Campus Simulator",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-mit-simulator",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-mont-saint-michel-astra",
+      "title": "Mont Saint-Michel · Abbey and bay",
+      "collection": "real",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-mont-saint-michel-astra",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-montclair-state-campus",
+      "title": "Montclair State University · Campus Panorama",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-montclair-state-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-myvi-vice-kl",
+      "title": "Kuala Lumpur · Myvi Vice",
+      "collection": "stylized",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-myvi-vice-kl",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-nalanda-lost-world",
+      "title": "Nālandā · The lost university",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-nalanda-lost-world",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-nanyang-polytechnic-amphitheater",
+      "title": "Nanyang Polytechnic · Amphitheatre",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-nanyang-polytechnic-amphitheater",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-nanyang-technological-university-lost-on-campus",
+      "title": "Nanyang Technological University · Lost on Campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-nanyang-technological-university-lost-on-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-napali-coast",
+      "title": "Kauai · Na Pali coast study",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-napali-coast",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-neon-city-3d-assets-models-interiors-after-dark-nightclub-glb",
+      "title": "Neon City · After Dark Nightclub",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-neon-city-3d-assets-models-interiors-after-dark-nightclub-glb",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-neon-city-3d-assets-models-interiors-astrocode-hq-glb",
+      "title": "Neon City · Astrocode HQ",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-neon-city-3d-assets-models-interiors-astrocode-hq-glb",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-neon-city-3d-assets-models-interiors-bek-studios-glb",
+      "title": "Neon City · BEK Studios",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-neon-city-3d-assets-models-interiors-bek-studios-glb",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-neon-city-3d-assets-models-interiors-garden-flat-glb",
+      "title": "Neon City · Garden Flat",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-neon-city-3d-assets-models-interiors-garden-flat-glb",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-neon-city-3d-assets-models-interiors-neon-bank-glb",
+      "title": "Neon City · Neon Bank",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-neon-city-3d-assets-models-interiors-neon-bank-glb",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-neon-city-3d-assets-models-interiors-neon-motors-garage-glb",
+      "title": "Neon City · Neon Motors Garage",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-neon-city-3d-assets-models-interiors-neon-motors-garage-glb",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-neon-city-3d-assets-models-interiors-nexus-cafe-glb",
+      "title": "Neon City · Nexus Café",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-neon-city-3d-assets-models-interiors-nexus-cafe-glb",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-neon-city-3d-assets-models-interiors-player-apartment-glb",
+      "title": "Neon City · Player Apartment",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-neon-city-3d-assets-models-interiors-player-apartment-glb",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-neon-city-3d-assets-models-interiors-police-station-glb",
+      "title": "Neon City · Police Station",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-neon-city-3d-assets-models-interiors-police-station-glb",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-neon-city-3d-assets-models-interiors-skyline-loft-glb",
+      "title": "Neon City · Skyline Loft",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-neon-city-3d-assets-models-interiors-skyline-loft-glb",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-neon-city-3d-assets-models-interiors-switchback-suite-glb",
+      "title": "Neon City · Switchback Suite",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-neon-city-3d-assets-models-interiors-switchback-suite-glb",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-neuchatel-3d",
+      "title": "Neuchâtel · City Panorama",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-neuchatel-3d",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-nju-suzhou-campus",
+      "title": "Nanjing University · Suzhou campus",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-nju-suzhou-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-nju-xianlin-campus",
+      "title": "Nanjing University · Xianlin campus",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-nju-xianlin-campus",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-njupt-xianlin-campus",
+      "title": "Nanjing University of Posts and Telecommunications · Xianlin Campus",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-njupt-xianlin-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-northeastern-boston-simulator",
+      "title": "Northeastern University · Boston Campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-northeastern-boston-simulator",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-northwestern-evanston-simulator",
+      "title": "Northwestern University · Lakefront Campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-northwestern-evanston-simulator",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-ntu-taipei-campus-digital-twin",
+      "title": "National Taiwan University · Campus Digital Twin",
+      "collection": "real",
+      "format": "usdc",
+      "gallery": "https://vibezoo.world/gallery#a-ntu-taipei-campus-digital-twin",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-open-house-kingsbridge",
+      "title": "Open House · Kingsbridge",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-open-house-kingsbridge",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-opus-beach-house",
+      "title": "Opus 5.5 · Beach House",
+      "collection": "realistic",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-opus-beach-house",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-opus-citygen-art-nouveau-interior",
+      "title": "Citygen · Art Nouveau",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-opus-citygen-art-nouveau-interior",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-opus-citygen-beaux-arts-interior",
+      "title": "Citygen · Beaux-Arts",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-opus-citygen-beaux-arts-interior",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-opus-citygen-classicist-manor-interior",
+      "title": "Citygen · Classicist Manor",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-opus-citygen-classicist-manor-interior",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-opus-citygen-french-classical-interior",
+      "title": "Citygen · French Classical",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-opus-citygen-french-classical-interior",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-opus-citygen-kaunas-deco-interior",
+      "title": "Citygen · Kaunas Deco",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-opus-citygen-kaunas-deco-interior",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-opus-citygen-klaipeda-interior",
+      "title": "Citygen · Klaipėda",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-opus-citygen-klaipeda-interior",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-opus-citygen-vilnius-old-town-interior",
+      "title": "Citygen · Vilnius Old Town",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-opus-citygen-vilnius-old-town-interior",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-opus-sacred-monkey-forest",
+      "title": "Bali · Sacred Monkey Forest",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-opus-sacred-monkey-forest",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-osaka-university-suita-engineering",
+      "title": "Osaka University · Engineering plaza in Suita",
+      "collection": "real",
+      "format": "sog",
+      "gallery": "https://vibezoo.world/gallery#a-osaka-university-suita-engineering",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-oulu-bs3d-campus-mesh",
+      "title": "University of Oulu · BS3D Interior",
+      "collection": "real",
+      "format": "ply",
+      "gallery": "https://vibezoo.world/gallery#a-oulu-bs3d-campus-mesh",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-oxford-1897",
+      "title": "Oxford · Turn of the century",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-oxford-1897",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-pasar-seni-after-dark",
+      "title": "Kuala Lumpur · Pasar Seni After Dark",
+      "collection": "realistic",
+      "format": "procedural_scene",
+      "gallery": "https://vibezoo.world/gallery#a-pasar-seni-after-dark",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-pat-astra-fallingwater",
+      "title": "Fallingwater · Forest ravine",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-pat-astra-fallingwater",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-pat-astra-studio",
+      "title": "Pat’s studio",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-pat-astra-studio",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-pelican-post-shinjuku",
+      "title": "Tokyo · Cycling Around Shinjuku",
+      "collection": "real",
+      "format": "procedural_scene",
+      "gallery": "https://vibezoo.world/gallery#a-pelican-post-shinjuku",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-perth-synthetic-reality",
+      "title": "Perth · Swan River waterfront",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-perth-synthetic-reality",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-pes-university-engineering-block",
+      "title": "PES University · EC Campus Engineering Block",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-pes-university-engineering-block",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-pku-3d-yanyuan",
+      "title": "Peking University · Yanyuan Campus Tour",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-pku-3d-yanyuan",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-pku-yanyuan-simulator",
+      "title": "Peking University · A walk through Yanyuan",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-pku-yanyuan-simulator",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-pocket-nanning",
+      "title": "Nanning · Ten Miniatures",
+      "collection": "stylized",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-pocket-nanning",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-polyhaven-pine-forest-scene",
+      "title": "Poly Haven · Pine and fir forest",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-polyhaven-pine-forest-scene",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-pompeii-funes",
+      "title": "Pompeii · Ancient City Ruins",
+      "collection": "real",
+      "format": "sog",
+      "gallery": "https://vibezoo.world/gallery#a-pompeii-funes",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-purdue-after-rain",
+      "title": "Purdue University · After Rain",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-purdue-after-rain",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-purdue-boilersim",
+      "title": "Purdue University · BoilerSim",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-purdue-boilersim",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-realsee-astra-reconstruction-native",
+      "title": "Realsee · Interior scan",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-realsee-astra-reconstruction-native",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-roma-colosseum-reconstruction",
+      "title": "Rome · Colosseum and Imperial Streets",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-roma-colosseum-reconstruction",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-room-at-dawn",
+      "title": "6:51 · A room at dawn",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-room-at-dawn",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-royal-pavilion-brighton",
+      "title": "Brighton · Royal Pavilion",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-royal-pavilion-brighton",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-rutgers-livingston-makerspace",
+      "title": "Rutgers University · Livingston Makerspace",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-rutgers-livingston-makerspace",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-sakarya-university-esentepe-m8",
+      "title": "Sakarya University · Esentepe Campus",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-sakarya-university-esentepe-m8",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-salisbury-henson-science-hall",
+      "title": "Salisbury University · Henson Science Hall",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-salisbury-henson-science-hall",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-san-francisco-3d-atharv",
+      "title": "San Francisco · Downtown and the Golden Gate Bridge",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-san-francisco-3d-atharv",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-scau-four-seasons",
+      "title": "South China Agricultural University · Four Seasons at Wushan",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-scau-four-seasons",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-scenesmith-cafe-scene",
+      "title": "Café · Counter and seating",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-scenesmith-cafe-scene",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-scenesmith-commercial-kitchen-scene",
+      "title": "Commercial kitchen · Prep area",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-scenesmith-commercial-kitchen-scene",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-scenesmith-hotel-lobby-scene",
+      "title": "SceneSmith · Hotel Lobby",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-scenesmith-hotel-lobby-scene",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-scenesmith-hotel-suite-scene",
+      "title": "Hotel suite · Bedroom and bath",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-scenesmith-hotel-suite-scene",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-scenesmith-modern-living-room-scene",
+      "title": "Modern living room · Lounge",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-scenesmith-modern-living-room-scene",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-scenesmith-robotics-lab-scene",
+      "title": "Robotics lab · Dual-arm station",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-scenesmith-robotics-lab-scene",
+      "build_request": true,
+      "tested": {
+        "platform": "windows",
+        "task": "Tracking",
+        "version": "https://vibezoo.world/gallery#a-scenesmith-robotics-lab-scene/a23d7abcc9be502cf42580b3939a277eb394b03809e5c943"
+      },
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-scenesmith-science-lab-scene",
+      "title": "Science lab · Workbench",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-scenesmith-science-lab-scene",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-schaffhausen-fronwagplatz-3dgs",
+      "title": "Schaffhausen · Fronwagplatz",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-schaffhausen-fronwagplatz-3dgs",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-scranton-office",
+      "title": "Scranton office · Reception and desks",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-scranton-office",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-sculta-interior-atelier",
+      "title": "Sculta · Design Studio",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-sculta-interior-atelier",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-sculta-interior-breakfast",
+      "title": "Sculta · Breakfast Nook",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-sculta-interior-breakfast",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-sculta-interior-broadcast",
+      "title": "Sculta · Recording Studio",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-sculta-interior-broadcast",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-sculta-interior-greenhouse",
+      "title": "Sculta · Plant Shop",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-sculta-interior-greenhouse",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-sculta-interior-lounge",
+      "title": "Sculta · Sunset Lounge",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-sculta-interior-lounge",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-sculta-interior-moonroom",
+      "title": "Sculta · Moonlit Bedroom",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-sculta-interior-moonroom",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-sculta-interior-newsroom",
+      "title": "Sculta · Retro Newsroom",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-sculta-interior-newsroom",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-sculta-interior-playroom",
+      "title": "Sculta · Toy Workshop",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-sculta-interior-playroom",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-sculta-interior-washroom",
+      "title": "Sculta · Laundrette",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-sculta-interior-washroom",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-scut-three-campuses",
+      "title": "South China University of Technology · Three Campuses",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-scut-three-campuses",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-sdu-central-campus-3d",
+      "title": "Shandong University · Central Campus",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-sdu-central-campus-3d",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-seoul-jongno-walk",
+      "title": "Seoul · Jongno Walk",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-seoul-jongno-walk",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-seu-jiulonghu",
+      "title": "Southeast University · Jiulonghu",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-seu-jiulonghu",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-shandong-university-dual-campus",
+      "title": "Shandong University · Mountains and Sea",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-shandong-university-dual-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-shanghai-bund",
+      "title": "Shanghai · The Bund and Lujiazui",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-shanghai-bund",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-shangxia-tian-guang",
+      "title": "Old Summer Palace · Sky and water",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-shangxia-tian-guang",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-shibati",
+      "title": "Chongqing · Shibati",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-shibati",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-shuimu-tsinghua",
+      "title": "Tsinghua University · Autumn campus",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-shuimu-tsinghua",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-sichuan-university-science-engineering",
+      "title": "Sichuan University of Science and Engineering, Yibin Campus",
+      "collection": "stylized",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-sichuan-university-science-engineering",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-sivergues-provence-village",
+      "title": "Provence · Sivergues Village",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-sivergues-provence-village",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-sjtu-minhang",
+      "title": "Shanghai Jiao Tong University · Minhang",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-sjtu-minhang",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-sjtu-minhang-miniature",
+      "title": "Shanghai Jiao Tong University · Minhang in Miniature",
+      "collection": "stylized",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-sjtu-minhang-miniature",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-sjzu-campus",
+      "title": "Shenyang Jianzhu University · Hunnan",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-sjzu-campus",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-sonnet-beach-house",
+      "title": "Sonnet 5.5 · Beach House",
+      "collection": "realistic",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-sonnet-beach-house",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-sri-dalada-maligawa-3d",
+      "title": "Kandy · Temple of the Sacred Tooth Relic",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-sri-dalada-maligawa-3d",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-stanford-astra-scenes",
+      "title": "Stanford University · Main Quad and beyond",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-stanford-astra-scenes",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-stanford-campus-explorer",
+      "title": "Stanford University · Campus Explorer",
+      "collection": "stylized",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-stanford-campus-explorer",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-stanford-open-campus-map",
+      "title": "Stanford University · Open Campus Map",
+      "collection": "real",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-stanford-open-campus-map",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-stanford-quad",
+      "title": "Stanford University · Main Quad",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-stanford-quad",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-stanford-simulator-matthew-yu",
+      "title": "Stanford University · Campus Simulator",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-stanford-simulator-matthew-yu",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-stonehenge-solstice",
+      "title": "Stonehenge · Summer Solstice",
+      "collection": "realistic",
+      "format": "procedural_scene",
+      "gallery": "https://vibezoo.world/gallery#a-stonehenge-solstice",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-suat-digital-campus",
+      "title": "Shenzhen University of Advanced Technology · Guangming",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-suat-digital-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-swjtu-fly-jiuli",
+      "title": "Southwest Jiaotong University · Jiuli campus flyover",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-swjtu-fly-jiuli",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-swjtu-xipu-campus",
+      "title": "Southwest Jiaotong University · Xipu campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-swjtu-xipu-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-taipei101-fireworks",
+      "title": "Taipei 101 · Xinyi District",
+      "collection": "realistic",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-taipei101-fireworks",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-taohuayuan",
+      "title": "Peach Blossom Spring",
+      "collection": "stylized",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-taohuayuan",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-thu-living-map",
+      "title": "Tsinghua University · Miniature model",
+      "collection": "stylized",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-thu-living-map",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-tu-delft-aula-library-3dgs",
+      "title": "TU Delft · Aula and library",
+      "collection": "real",
+      "format": "splat",
+      "gallery": "https://vibezoo.world/gallery#a-tu-delft-aula-library-3dgs",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-tum-downtown-campus-photogrammetry-laser-scan",
+      "title": "Technical University of Munich · Downtown Campus Survey",
+      "collection": "real",
+      "format": "obj",
+      "gallery": "https://vibezoo.world/gallery#a-tum-downtown-campus-photogrammetry-laser-scan",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-tum-main-campus-3dgs",
+      "title": "Technical University of Munich · Main campus streets",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-tum-main-campus-3dgs",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-uc-san-diego-simulator",
+      "title": "UC San Diego Campus Simulator",
+      "collection": "stylized",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-uc-san-diego-simulator",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-uchicago-campus-simulator",
+      "title": "University of Chicago Campus Simulator",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-uchicago-campus-simulator",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-ucla-campus-world",
+      "title": "UCLA · Main Campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-ucla-campus-world",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-ucsb-campus-3dgs",
+      "title": "UC Santa Barbara · Campus from above",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-ucsb-campus-3dgs",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-ugm-engineering-campus",
+      "title": "Universitas Gadjah Mada · Faculty of Engineering",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-ugm-engineering-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-uiuc-the-quad",
+      "title": "The Quad at the University of Illinois Urbana-Champaign",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-uiuc-the-quad",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-unbuilt-empires",
+      "title": "Unbuilt Empire",
+      "collection": "stylized",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-unbuilt-empires",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-universidad-del-rosario-el-claustro",
+      "title": "Universidad del Rosario · El Claustro",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-universidad-del-rosario-el-claustro",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-university-of-cologne-virtual-campus",
+      "title": "University of Cologne · Campus Buildings",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-university-of-cologne-virtual-campus",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-university-of-oulu-virtual-campus",
+      "title": "University of Oulu · Virtual Campus",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-university-of-oulu-virtual-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-uoft-bahen-centre",
+      "title": "University of Toronto · Bahen Centre",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-uoft-bahen-centre",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-uoft-sandford-fleming-atrium",
+      "title": "University of Toronto · The Pit",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-uoft-sandford-fleming-atrium",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-usamv-bucharest-fifim",
+      "title": "Bucharest · USAMV Faculty Grounds",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-usamv-bucharest-fifim",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-usask-engineering-1b71",
+      "title": "University of Saskatchewan · Nutrien Lecture Theatre",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-usask-engineering-1b71",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-usask-golden-jubilee-garden",
+      "title": "University of Saskatchewan · Golden Jubilee Garden",
+      "collection": "real",
+      "format": "sog",
+      "gallery": "https://vibezoo.world/gallery#a-usask-golden-jubilee-garden",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-usask-health-sciences-1150",
+      "title": "University of Saskatchewan · Health Sciences 1150",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-usask-health-sciences-1150",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-usask-thorvaldson-271",
+      "title": "University of Saskatchewan · Thorvaldson 271",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-usask-thorvaldson-271",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-usask-thorvaldson-snow",
+      "title": "University of Saskatchewan · Thorvaldson in winter",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-usask-thorvaldson-snow",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-usfq-cumbaya-campus",
+      "title": "Universidad San Francisco de Quito · Cumbayá Campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-usfq-cumbaya-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-ut-austin-longhorn-simulator",
+      "title": "UT Austin · Longhorn Simulator",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-ut-austin-longhorn-simulator",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-ut-dallas-simulator",
+      "title": "UT Dallas · Main Campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-ut-dallas-simulator",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-van-castle-funes",
+      "title": "Van · Castle Hill in Winter",
+      "collection": "real",
+      "format": "sog",
+      "gallery": "https://vibezoo.world/gallery#a-van-castle-funes",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-vanderbilt-simulator",
+      "title": "Vanderbilt University · Campus Walk",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-vanderbilt-simulator",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-vesper-ridge-ue-project",
+      "title": "Mountain monastery · Lakeside ruins",
+      "collection": "realistic",
+      "format": "uproject",
+      "gallery": "https://vibezoo.world/gallery#a-vesper-ridge-ue-project",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-vindonissa-amphitheater",
+      "title": "Windisch · Vindonissa amphitheater",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-vindonissa-amphitheater",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-virtual-waterloo",
+      "title": "University of Waterloo · Inside Ring Road",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-virtual-waterloo",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-vivy-worlds-interior-01",
+      "title": "Vivy · Interior 01",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-vivy-worlds-interior-01",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-vivy-worlds-interior-02",
+      "title": "Vivy · Interior 02",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-vivy-worlds-interior-02",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-vivy-worlds-interior-03",
+      "title": "Vivy · Interior 03",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-vivy-worlds-interior-03",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-vivy-worlds-interior-04",
+      "title": "Vivy · Interior 04",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-vivy-worlds-interior-04",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-vivy-worlds-interior-05",
+      "title": "Vivy · Interior 05",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-vivy-worlds-interior-05",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-vivy-worlds-interior-06",
+      "title": "Vivy · Interior 06",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-vivy-worlds-interior-06",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-vivy-worlds-interior-07",
+      "title": "Vivy · Interior 07",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-vivy-worlds-interior-07",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-vivy-worlds-interior-08",
+      "title": "Vivy · Interior 08",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-vivy-worlds-interior-08",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-vivy-worlds-interior-09",
+      "title": "Vivy · Interior 09",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-vivy-worlds-interior-09",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-vivy-worlds-interior-10",
+      "title": "Vivy · Interior 10",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-vivy-worlds-interior-10",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-vivy-worlds-interior-11",
+      "title": "Vivy · Interior 11",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-vivy-worlds-interior-11",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-vivy-worlds-interior-12",
+      "title": "Vivy · Interior 12",
+      "collection": "stylized",
+      "format": "glb",
+      "gallery": "https://vibezoo.world/gallery#a-vivy-worlds-interior-12",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-warsaw-technology-aula",
+      "title": "Warsaw University of Technology · Aula",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-warsaw-technology-aula",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-washington-lee-university-campus",
+      "title": "Washington and Lee University · Campus Lawn",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-washington-lee-university-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-west-lake-first-snow",
+      "title": "Hangzhou · First snow at West Lake",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-west-lake-first-snow",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-westlake-yungu-campus",
+      "title": "Westlake University · Yungu campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-westlake-yungu-campus",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-whu-luojia-spring",
+      "title": "Wuhan University · Luojia Hill",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-whu-luojia-spring",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-wudaokou-beijing",
+      "title": "Beijing · Wudaokou district",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-wudaokou-beijing",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-xiaoxitian-mahavira-hall",
+      "title": "Xiaoxitian · Mahavira Hall",
+      "collection": "real",
+      "format": "sog",
+      "gallery": "https://vibezoo.world/gallery#a-xiaoxitian-mahavira-hall",
+      "build_request": false,
+      "build_status": "review_both"
+    },
+    {
+      "id": "a-yczx-campus",
+      "title": "Yancheng Middle School · Luming Road",
+      "collection": "real",
+      "format": "blend",
+      "gallery": "https://vibezoo.world/gallery#a-yczx-campus",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-yonsei-sinchon-1997",
+      "title": "Yonsei University · Sinchon campus in 1997",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-yonsei-sinchon-1997",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-york-keele-campus-simulator",
+      "title": "York University · Keele campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-york-keele-campus-simulator",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-youyuan-suzhou",
+      "title": "Suzhou garden · Moonlight walk",
+      "collection": "realistic",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-youyuan-suzhou",
+      "build_request": true,
+      "build_status": "publishable"
+    },
+    {
+      "id": "a-yuanmingyuan-grand-tour",
+      "title": "Yuanmingyuan · A Tour of Three Gardens",
+      "collection": "realistic",
+      "format": "procedural_scene",
+      "gallery": "https://vibezoo.world/gallery#a-yuanmingyuan-grand-tour",
+      "build_request": false,
+      "build_status": "review_entry"
+    },
+    {
+      "id": "a-zhejiang-shuren-gongchenqiao",
+      "title": "Zhejiang Shuren University Gongchenqiao Campus",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-zhejiang-shuren-gongchenqiao",
+      "build_request": false,
+      "build_status": "review_license"
+    },
+    {
+      "id": "a-zurich-3d",
+      "title": "Zurich · Old Town river valley",
+      "collection": "real",
+      "format": "html",
+      "gallery": "https://vibezoo.world/gallery#a-zurich-3d",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "a-zurich-hauptbahnhof-3dgs",
+      "title": "Zurich Main Station · Concourse",
+      "collection": "real",
+      "format": "json",
+      "gallery": "https://vibezoo.world/gallery#a-zurich-hauptbahnhof-3dgs",
+      "build_request": true,
+      "build_status": "license_unknown"
+    },
+    {
+      "id": "u-74d2f9e27d799c7532120f97",
+      "title": "Beijing Normal University · Winter campus",
+      "collection": "real",
+      "format": "ue",
+      "gallery": "https://vibezoo.world/gallery#u-74d2f9e27d799c7532120f97",
+      "build_request": true,
+      "tested": {
+        "platform": "windows",
+        "task": "Tracking",
+        "version": "https://vibezoo.world/gallery#u-74d2f9e27d799c7532120f97/994f56751ad94e1b649715f349ec34e761f0656aaeed4300"
+      },
+      "build_status": "publishable"
+    }
+  ]
+}
